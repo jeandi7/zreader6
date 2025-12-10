@@ -760,7 +760,7 @@ func (plantUMLArchimateSchema *PlantUMLArchimateSchema) Generate(pngfilename str
 				line := fmt.Sprintf("rectangle \"permission %s is duplicated in definition %s \" #red", zperm.Name, zdef.Name)
 				out = append(out, line)
 			default:
-				line := fmt.Sprintf("Business_Object(%s,\"%s\") <<permission>>", zperm.ID, zperm.Name)
+				line := fmt.Sprintf("Application_Service(%s,\"%s\") <<permission>>", zperm.ID, zperm.Name)
 				line2 := fmt.Sprintf("Rel_Association(%s,%s)", zdef.ID, zperm.ID)
 				out = append(out, line)
 				out = append(out, line2)

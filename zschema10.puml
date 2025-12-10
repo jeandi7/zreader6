@@ -30,25 +30,25 @@ Rel_Access_w(r7,b1)
 Business_Object(r8,"resource") <<relation>>
 Rel_Association(b4,r8)
 Rel_Access_w(r8,b2)
-Business_Object(p1,"manage") <<permission>>
+Application_Service(p1,"manage") <<permission>>
 Rel_Association(b2,p1)
 Rel_Access_w(p1,r1)
-Business_Object(p2,"view") <<permission>>
+Application_Service(p2,"view") <<permission>>
 Rel_Association(b2,p2)
 Business_Object(o1,"+") <<op>>
 Rel_Access_w(p2,o1)
 Rel_Access_w(o1,r2)
 Rel_Access_w(o1,r1)
-Business_Object(p3,"member") <<permission>>
+Application_Service(p3,"member") <<permission>>
 Rel_Association(b3,p3)
 Business_Object(o2,"+") <<op>>
 Rel_Access_w(p3,o2)
 Rel_Access_w(o2,r4)
 Rel_Access_w(o2,r3)
-Business_Object(p4,"admin") <<permission>>
+Application_Service(p4,"admin") <<permission>>
 Rel_Association(b4,p4)
 Rel_Access_w(p4,r6)
-Business_Object(p5,"member") <<permission>>
+Application_Service(p5,"member") <<permission>>
 Rel_Association(b4,p5)
 Business_Object(o3,"+") <<op>>
 Rel_Access_w(p5,o3)
